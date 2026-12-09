@@ -1,16 +1,92 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**busra3442/busra3442** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Merhaba, Ben Büşra Sevindik 👋
 
-Here are some ideas to get you started:
+### Bilgisayar Mühendisliği Son Sınıf Öğrencisi | Yapay Zeka, Makine Öğrenmesi & Full-Stack Yazılım Geliştirme
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/busrasevindik/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@busrasevindik182)
+[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://busra3442.github.io/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:busrasevindik182@gmail.com)
+</div>
+
+---
+
+### 👩‍💻 Hakkımda (TR)
+
+**Sivas Cumhuriyet Üniversitesi Bilgisayar Mühendisliği** son sınıf öğrencisiyim. **Yapay Zeka** ve **Uçtan Uca Yazılım Mühendisliği** alanlarını bir araya getirerek; bilgisayarlı görü ve makine öğrenmesi modelleri geliştiriyor, bu modelleri ölçeklenebilir ve kullanıcı odaklı web uygulamalarına dönüştürüyorum.
+
+- 🔭 **Bitirme Araştırması:** **COCO-C** veri seti üzerinde çevresel bozulmalar altında gerçek zamanlı nesne tespiti modellerinin hata dinamiklerini ve tahmin güvenilirliğini karşılaştırmalı olarak inceliyorum.
+- 📝 **Akademik Çalışmalar:** Öğrenci başarısı ve okul bırakma tahminine yönelik bir makine öğrenmesi bildiri çalışması ile derin öğrenme modelleri üzerine kalibrasyon analizleri yürütüyorum.
+- 🚀 **Sonraki Hedef:** **2027 Bahar Dönemi Uzun Dönem Sektör Stajı** kapsamında, yapay zeka/bilgisayarlı görü modellerini ve full-stack çözümleri gerçek üretim ortamlarında geliştirme ve ölçeklendirme deneyimi kazanmayı hedefliyorum.
+- 🏆 **Başarı:** 48 saatlik *TUA Astro Hackathon* yarışmasında A* ve Hybrid A* algoritmalarıyla geliştirdiğimiz otonom ay aracı rota optimizasyonu projesiyle **1.'lik Ödülü**.
+
+#### 📌 Öne Çıkan Projeler
+
+| Proje | Açıklama | Teknolojiler |
+| :--- | :--- | :--- |
+| **[Otel Rezervasyon Yönetim Sistemi](https://github.com/busra3442/Otel_Rezervasyon_Yonetim_Sistemi)** | Rol tabanlı yetkilendirme ve tam CRUD iş akışlarına sahip otel rezervasyon ve yönetim web uygulaması. | `C#` `ASP.NET Core 8.0 MVC` `EF Core 9` `SQLite` `Bootstrap 5` |
+| **[Başvuru Takipçisi](https://github.com/busra3442/Basvuru_Takipcisi)** | JWT kimlik doğrulamalı, full-stack staj ve iş başvurusu takip platformu. | `Node.js` `Express 5` `Next.js 16` `React 19` `SQLite` |
+| **Perakende Müşteri Sayım & Yoğunluk Analizi** | Sektör stajı kapsamında geliştirilen, gerçek zamanlı giriş/çıkış takibi ve bölge bazlı yoğunluk analizi sistemi. | `Python` `OpenCV` `YOLOv8` |
+| **[Konut Fiyatı Tahmini Pipeline](https://github.com/busra3442/Makine-Ogrenmesi-ile-Konut-Fiyati-Tahmini)** | Uçtan uca veri ön işleme, özellik mühendisliği ve regresyon modelleme çalışması. | `Python` `Scikit-learn` `Pandas` |
+
+---
+
+### 👩‍💻 About Me (EN)
+
+I am a senior **Computer Engineering** student at **Sivas Cumhuriyet University**, passionate about bridging **Artificial Intelligence** and **End-to-End Software Engineering**. I focus on building computer vision and machine learning models—and turning them into scalable, user-ready web applications.
+
+- 🔭 **Graduation Research:** Conducting a comparative benchmark study on real-time object detection models under environmental degradations using the **COCO-C** dataset.
+- 📝 **Academic Work:** Working on a machine learning conference paper analyzing student dropout and academic success patterns, alongside deep learning model calibration studies.
+- 🚀 **Next Milestone:** Seeking a **Spring 2027 Long-Term Engineering Internship** to deploy and scale AI/CV models and full-stack solutions in real-world production environments.
+- 🏆 **Achievement:** **1st Place Winner** at the 48-hour *TUA Astro Hackathon* (autonomous lunar rover route optimization using A* and Hybrid A* algorithms).
+
+#### 📌 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[Otel Rezervasyon Yönetim Sistemi](https://github.com/busra3442/Otel_Rezervasyon_Yonetim_Sistemi)** | Role-based hotel reservation and management web application with full CRUD workflows. | `C#` `ASP.NET Core 8.0 MVC` `EF Core 9` `SQLite` `Bootstrap 5` |
+| **[Başvuru Takipçisi](https://github.com/busra3442/Basvuru_Takipcisi)** | Full-stack internship and job application tracking platform with JWT authentication. | `Node.js` `Express 5` `Next.js 16` `React 19` `SQLite` |
+| **Retail Customer Counting & Density Analysis** | Real-time entry/exit tracking and zone-based crowd density system developed during industry internship. | `Python` `OpenCV` `YOLOv8` |
+| **[Housing Price Prediction Pipeline](https://github.com/busra3442/Makine-Ogrenmesi-ile-Konut-Fiyati-Tahmini)** | End-to-end data preprocessing, feature engineering, and regression modeling pipeline. | `Python` `Scikit-learn` `Pandas` |
+
+---
+
+### 🛠️ Tech Stack / Teknoloji Yığını
+
+**Artificial Intelligence & Computer Vision**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+</p>
+
+**Backend & Full-Stack Development**
+<p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/RESTful_API-02569B?style=flat-square&logo=api&logoColor=white" />
+</p>
+
+**Databases & Developer Tools**
+<p>
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+</p>
+
+---
