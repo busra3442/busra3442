@@ -17,7 +17,7 @@
 **Sivas Cumhuriyet Üniversitesi Bilgisayar Mühendisliği** son sınıf öğrencisiyim. **Yapay Zeka** ve **Uçtan Uca Yazılım Mühendisliği** alanlarını bir araya getirerek; bilgisayarlı görü ve makine öğrenmesi modelleri geliştiriyor, bu modelleri ölçeklenebilir ve kullanıcı odaklı web uygulamalarına dönüştürüyorum.
 
 - 🔭 **Bitirme Araştırması:** **COCO-C** veri seti üzerinde çevresel bozulmalar altında gerçek zamanlı nesne tespiti modellerinin hata dinamiklerini ve tahmin güvenilirliğini karşılaştırmalı olarak inceliyorum.
-- 📝 **Akademik Çalışmalar:** Öğrenci başarısı ve okul bırakma tahminine yönelik bir makine öğrenmesi bildiri çalışması ile derin öğrenme modelleri üzerine kalibrasyon analizleri yürütüyorum.
+- 📝 **Akademik Çalışmalar:** Atık görüntü sınıflandırmasında sınıf dengesizliği (ağırlıklı kayıp fonksiyonu) ve MD5 tabanlı yinelenen görüntü temizliğinin MLP ile klasik yöntemler üzerindeki etkisini inceleyen bir derin öğrenme bildirisi ile öğrenci terki/akademik başarı tahminine yönelik bir makine öğrenmesi bildiri çalışması yürütüyorum.
 - 🚀 **Sonraki Hedef:** **2027 Bahar Dönemi Uzun Dönem Sektör Stajı** kapsamında, yapay zeka/bilgisayarlı görü modellerini ve full-stack çözümleri gerçek üretim ortamlarında geliştirme ve ölçeklendirme deneyimi kazanmayı hedefliyorum.
 - 🏆 **Başarı:** 48 saatlik *TUA Astro Hackathon* yarışmasında A* ve Hybrid A* algoritmalarıyla geliştirdiğimiz otonom ay aracı rota optimizasyonu projesiyle **1.'lik Ödülü**.
 
