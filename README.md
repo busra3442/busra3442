@@ -25,10 +25,12 @@
 
 | Proje | Açıklama | Teknolojiler |
 | :--- | :--- | :--- |
+| **[RentGo — Araç Kiralama Sistemi](https://github.com/busra3442/RentGo-Arac-Kiralama-Sistemi)** | Müşteri, personel, firma sahibi ve yönetici rolleriyle dinamik fiyatlandırma, kupon yönetimi ve rezervasyon takibi sunan full-stack araç kiralama uygulaması. | `React` `Tailwind CSS` `Django REST Framework` `Python` `JWT` |
+| **[Akıllı Sınav & Performans Analiz Platformu](https://github.com/busra3442/smart-postgraduation-exam-and-review-platform)** | ALES ve YDS/YÖKDİL performans takibi, ağırlıklı yerleştirme puanı simülasyonu, deneme bazlı konu analizi ve SM-2 aralıklı tekrar sistemi sunan web platformu. | `FastAPI` `PostgreSQL` `Redis` `Next.js` `TypeScript` `Docker` |
 | **[Otel Rezervasyon Yönetim Sistemi](https://github.com/busra3442/Otel_Rezervasyon_Yonetim_Sistemi)** | Rol tabanlı yetkilendirme ve tam CRUD iş akışlarına sahip otel rezervasyon ve yönetim web uygulaması. | `C#` `ASP.NET Core 8.0 MVC` `EF Core 9` `SQLite` `Bootstrap 5` |
 | **[Başvuru Takipçisi](https://github.com/busra3442/Basvuru_Takipcisi)** | JWT kimlik doğrulamalı, full-stack staj ve iş başvurusu takip platformu. | `Node.js` `Express 5` `Next.js 16` `React 19` `SQLite` |
-| **Perakende Müşteri Sayım & Yoğunluk Analizi** | Sektör stajı kapsamında geliştirilen, gerçek zamanlı giriş/çıkış takibi ve bölge bazlı yoğunluk analizi sistemi. | `Python` `OpenCV` `YOLOv8` |
-| **[Konut Fiyatı Tahmini Pipeline](https://github.com/busra3442/Makine-Ogrenmesi-ile-Konut-Fiyati-Tahmini)** | Uçtan uca veri ön işleme, özellik mühendisliği ve regresyon modelleme çalışması. | `Python` `Scikit-learn` `Pandas` |
+| **[TUA Astro Hackathon — Otonom Ay Aracı (1.'lik)](https://github.com/sinemceng/stardevs_tua_hackathon)** | Kaya tespiti ile Ultimate A* ve Hybrid A* algoritmalarını birleştiren otonom ay aracı rota optimizasyonu ve simülasyon sistemi. | `Python` `TensorFlow` `A* / Hybrid A*` `Streamlit` `Pygame` |
+| **[Konut Fiyatı Tahmini Pipeline](https://github.com/busra3442/Makine-Ogrenmesi-ile-Konut-Fiyati-Tahmini)** | Gayrimenkul verileri üzerinde veri temizleme, öznitelik mühendisliği ve regresyon modelleriyle uçtan uca fiyat tahmini çalışması. | `Python` `Scikit-learn` `Pandas` |
 
 ---
 
@@ -45,10 +47,12 @@ I am a senior **Computer Engineering** student at **Sivas Cumhuriyet University*
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **[RentGo — Car Rental Platform](https://github.com/busra3442/RentGo-Arac-Kiralama-Sistemi)** | Full-stack car rental application featuring customer, staff, owner, and admin roles with dynamic pricing, coupon management, and reservation tracking. | `React` `Tailwind CSS` `Django REST Framework` `Python` `JWT` |
+| **[Smart Exam & Performance Analytics Platform](https://github.com/busra3442/smart-postgraduation-exam-and-review-platform)** | Full-stack academic analytics platform offering ALES & YDS/YÖKDİL tracking, weighted score simulation, topic analysis, and SM-2 spaced repetition. | `FastAPI` `PostgreSQL` `Redis` `Next.js` `TypeScript` `Docker` |
 | **[Otel Rezervasyon Yönetim Sistemi](https://github.com/busra3442/Otel_Rezervasyon_Yonetim_Sistemi)** | Role-based hotel reservation and management web application with full CRUD workflows. | `C#` `ASP.NET Core 8.0 MVC` `EF Core 9` `SQLite` `Bootstrap 5` |
 | **[Başvuru Takipçisi](https://github.com/busra3442/Basvuru_Takipcisi)** | Full-stack internship and job application tracking platform with JWT authentication. | `Node.js` `Express 5` `Next.js 16` `React 19` `SQLite` |
-| **Retail Customer Counting & Density Analysis** | Real-time entry/exit tracking and zone-based crowd density system developed during industry internship. | `Python` `OpenCV` `YOLOv8` |
-| **[Housing Price Prediction Pipeline](https://github.com/busra3442/Makine-Ogrenmesi-ile-Konut-Fiyati-Tahmini)** | End-to-end data preprocessing, feature engineering, and regression modeling pipeline. | `Python` `Scikit-learn` `Pandas` |
+| **[TUA Astro Hackathon — Lunar Rover (1st Place)](https://github.com/sinemceng/stardevs_tua_hackathon)** | Autonomous lunar rover navigation and path optimization system combining rock detection with Ultimate A* and Hybrid A* algorithms. | `Python` `TensorFlow` `A* / Hybrid A*` `Streamlit` `Pygame` |
+| **[Housing Price Prediction Pipeline](https://github.com/busra3442/Makine-Ogrenmesi-ile-Konut-Fiyati-Tahmini)** | End-to-end machine learning pipeline for housing price prediction with data cleaning, feature engineering, and regression modeling. | `Python` `Scikit-learn` `Pandas` |
 
 ---
 
@@ -97,4 +101,3 @@ I am a senior **Computer Engineering** student at **Sivas Cumhuriyet University*
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
 </p>
-
